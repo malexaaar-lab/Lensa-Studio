@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#171717">
+  <title>Lensa Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Lensa Studio home"><span class="brand-mark">L</span><span>LENSA <small>STUDIO</small></span></a>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR PERSONAL PHOTOGRAPHY COMPANION</p>
+      <h1>See it.<br><em>Frame it.</em></h1>
+      <p class="hero-copy">Find your angle, explore your creativity, and make every frame count.</p>
+      <button class="primary" data-view="camera">Open camera <span>↗</span></button>
+      <div class="hero-meta"><span>01 / CREATE</span><span>PHOTOGRAPH WITH INTENTION</span></div>
+    </section>
+
+    <nav class="nav" aria-label="Main navigation">
+      <button class="nav-item active" data-view="home"><span>⌂</span>Home</button>
+      <button class="nav-item" data-view="poses"><span>✳</span>Poses</button>
+      <button class="nav-item" data-view="camera"><span>◎</span>Camera</button>
+      <button class="nav-item" data-view="learn"><span>▦</span>Learn</button>
+      <button class="nav-item" data-view="gallery"><span>▤</span>Gallery</button>
+    </nav>
+
+    <section class="view active" id="home">
+      <div class="section-heading"><div><p class="eyebrow">START CREATING</p><h2>Your studio</h2></div><span class="muted">01 — 05</span></div>
+      <div class="feature-grid">
+        <button class="feature feature-dark" data-view="poses"><span class="feature-num">01 / POSE LIBRARY</span><span class="feature-title">Find your<br>next pose.</span><span class="feature-link">Explore poses ↗</span></button>
+        <button class="feature feature-light" data-view="camera"><span class="feature-num">02 / PHOTObooth</span><span class="feature-title">Make a<br>photo strip.</span><span class="feature-link">Start shooting ↗</span></button>
+        <button class="feature feature-sand" data-view="learn"><span class="feature-num">03 / CAMERA SCHOOL</span><span class="feature-title">Learn to<br>compose.</span><span class="feature-link">Learn the basics ↗</span></button>
+        <button class="feature feature-outline" data-view="gallery"><span class="feature-num">04 / YOUR WORK</span><span class="feature-title">Keep your<br>best frames.</span><span class="feature-link">Open gallery ↗</span></button>
+      </div>
+      <div class="quote"><span>“</span><p>Great photographs begin with noticing the little things.</p></div>
+    </section>
+
+    <section class="view" id="poses">
+      <div class="section-heading"><div><p class="eyebrow">POSE LIBRARY</p><h2>Find your angle.</h2></div></div>
+      <p class="intro">Choose a setting and try a simple direction. Make it your own rather than copying it exactly.</p>
+      <div class="chips" id="poseFilters">
+        <button class="chip selected" data-filter="All">All</button><button class="chip" data-filter="Standing">Standing</button><button class="chip" data-filter="Sitting">Sitting</button><button class="chip" data-filter="Candid">Candid</button><button class="chip" data-filter="Group">Group</button>
+      </div>
+      <div class="pose-list" id="poseList"></div>
+    </section>
+
+    <section class="view" id="camera">
+      <div class="section-heading"><div><p class="eyebrow">CAPTURE SPACE</p><h2>Photobooth</h2></div><span class="live-dot">CAMERA</span></div>
+      <p class="intro">Allow camera access, choose a guide, and capture a four-frame strip.</p>
+      <div class="camera-shell">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="captureCanvas" hidden></canvas>
+        <div class="camera-placeholder" id="cameraPlaceholder"><span>◎</span><b>Your viewfinder</b><small>Start the camera to begin</small></div>
+        <div class="grid-overlay thirds" id="gridOverlay"><i></i><i></i></div>
+        <div class="camera-label">LENSA / LIVE VIEW</div>
+      </div>
+      <div class="camera-controls">
+        <button class="secondary" id="startCamera">Start camera</button>
+        <button class="secondary" id="flipGrid">Grid: on</button>
+        <button class="secondary" id="switchGrid">Grid: thirds</button>
+      </div>
+      <div class="booth-panel">
+        <div><p class="eyebrow">PHOTO STRIP</p><h3 id="shotCount">0 / 4 frames</h3></div>
+        <button class="primary" id="captureBtn" disabled>Capture frame</button>
+      </div>
+      <div class="strip" id="strip"><p class="muted">Your captured frames will appear here.</p></div>
+      <div class="camera-controls"><button class="secondary" id="resetStrip">Reset strip</button><button class="secondary" id="saveStrip" disabled>Save strip</button></div>
+      <p class="notice">Camera access requires HTTPS (or localhost) and your permission. Your captures stay in this browser unless you save or share them.</p>
+    </section>
+
+    <section class="view" id="learn">
+      <div class="section-heading"><div><p class="eyebrow">CAMERA SCHOOL</p><h2>Learn the frame.</h2></div></div>
+      <p class="intro">A few fundamentals can make a photograph feel more intentional.</p>
+      <article class="lesson"><span class="lesson-no">LESSON 01</span><h3>Rule of thirds</h3><p>Imagine your frame divided into nine equal sections. Place a subject near a line or intersection to create balance and visual interest.</p><div class="diagram thirds-demo"><i></i><i></i><b></b></div></article>
+      <article class="lesson"><span class="lesson-no">LESSON 02</span><h3>Look for leading lines</h3><p>Paths, railings, walls, and shadows can guide the viewer's eye toward your subject.</p><div class="line-demo"><span></span><span></span><span></span></div></article>
+      <article class="lesson"><span class="lesson-no">LESSON 03</span><h3>Notice the light</h3><p>Try soft light near a window or in open shade. Check where the light falls and how it shapes the scene.</p><div class="light-demo"></div></article>
+      <article class="lesson"><span class="lesson-no">LESSON 04</span><h3>Change your perspective</h3><p>Take a moment to try eye-level, a slightly higher viewpoint, or a wider composition. Choose the angle that tells your story.</p></article>
+    </section>
+
+    <section class="view" id="gallery">
+      <div class="section-heading"><div><p class="eyebrow">PERSONAL COLLECTION</p><h2>Your gallery.</h2></div></div>
+      <p class="intro">Photo strips saved on this device appear here.</p>
+      <div class="gallery-grid" id="galleryGrid"><p class="muted">No saved strips yet. Visit the Photobooth to create one.</p></div>
+    </section>
+  </main>
+  <footer><span>LENSA STUDIO</span><span>MAKE EVERY FRAME COUNT.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
