@@ -1,94 +1,92 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#171717">
-  <title>Lensa Studio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171816"><meta name="description" content="Lensa Studio — your personal photography companion.">
+<title>Lensa Studio — Photography, with intention</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Lensa Studio home"><span class="brand-mark">L</span><span>LENSA <small>STUDIO</small></span></a>
-    <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
-  </header>
-  <main>
-    <section class="hero">
-      <p class="eyebrow">YOUR PERSONAL PHOTOGRAPHY COMPANION</p>
-      <h1>See it.<br><em>Frame it.</em></h1>
-      <p class="hero-copy">Find your angle, explore your creativity, and make every frame count.</p>
-      <button class="primary" data-view="camera">Open camera <span>↗</span></button>
-      <div class="hero-meta"><span>01 / CREATE</span><span>PHOTOGRAPH WITH INTENTION</span></div>
-    </section>
+<div class="app-shell">
+<aside class="sidebar">
+  <a class="brand" href="#" data-view="home"><span class="brand-icon">L</span><span>LENSA<small>STUDIO</small></span></a>
+  <div class="side-label">WORKSPACE</div>
+  <nav class="side-nav">
+    <button class="nav-link active" data-view="home"><span>⌂</span>Overview</button>
+    <button class="nav-link" data-view="poses"><span>✳</span>Pose library</button>
+    <button class="nav-link" data-view="camera"><span>◎</span>Photobooth</button>
+    <button class="nav-link" data-view="learn"><span>▦</span>Learn photography</button>
+    <button class="nav-link" data-view="gallery"><span>▤</span>My gallery</button><button class="nav-link" data-view="inspiration"><span>✧</span>Inspiration board</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="side-tip"><span class="tip-star">✦</span><b>A little reminder</b><p>Look for the light. The rest will follow.</p></div><button class="nav-link" data-view="settings"><span>⚙</span>Settings</button><div class="version">LENSA STUDIO <span>VERSION 2.0</span></div></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="mobile-brand" data-view="home"><span class="brand-icon">L</span> LENSA STUDIO</button><div class="topbar-right"><span class="today-label" id="todayLabel"></span><button class="round-btn" id="themeBtn" title="Toggle appearance" aria-label="Toggle appearance">◐</button></div></header>
+<section class="view active" id="home">
+  <div class="welcome-row"><div><p class="eyebrow">YOUR CREATIVE SPACE <span class="eyebrow-line"></span></p><h1>Make room for<br><em>good light.</em></h1><p class="lead">A thoughtful space to plan your poses, practice your eye, and keep the moments you love.</p><button class="button button-dark" data-view="camera">Open photobooth <span>↗</span></button></div><div class="hero-art"><div class="hero-photo"><div class="photo-sun"></div><div class="photo-shape shape-one"></div><div class="photo-shape shape-two"></div><div class="hero-photo-caption">STUDY 001 · NATURAL LIGHT</div></div><div class="hero-note">FRAME<br>YOUR<br>POINT<br>OF VIEW<span>✳</span></div></div></div>
+  <div class="home-divider"><span>THE STUDIO</span><span>01 — 04</span></div>
+  <div class="dashboard-grid">
+    <button class="dash-card card-pose" data-view="poses"><span class="card-index">01 / DISCOVER</span><span class="dash-symbol">✳</span><strong>Find your<br>next pose.</strong><span class="card-action">Explore the library ↗</span></button>
+    <button class="dash-card card-booth" data-view="camera"><span class="card-index">02 / CAPTURE</span><span class="dash-symbol">◎</span><strong>Your own<br>photobooth.</strong><span class="card-action">Start shooting ↗</span></button>
+    <button class="dash-card card-learn" data-view="learn"><span class="card-index">03 / PRACTICE</span><span class="dash-symbol">▦</span><strong>Train your<br>photographer's eye.</strong><span class="card-action">Learn the basics ↗</span></button>
+    <button class="dash-card card-gallery" data-view="gallery"><span class="card-index">04 / COLLECT</span><span class="dash-symbol">▤</span><strong>Keep the<br>good moments.</strong><span class="card-action">Visit your gallery ↗</span></button>
+  </div>
+  <div class="bottom-note"><span class="big-quote">“</span><p>Photography is less about having the perfect camera and more about learning what you want to show.</p><span class="note-credit">A NOTE FROM LENSA</span></div>
+</section>
 
-    <nav class="nav" aria-label="Main navigation">
-      <button class="nav-item active" data-view="home"><span>⌂</span>Home</button>
-      <button class="nav-item" data-view="poses"><span>✳</span>Poses</button>
-      <button class="nav-item" data-view="camera"><span>◎</span>Camera</button>
-      <button class="nav-item" data-view="learn"><span>▦</span>Learn</button>
-      <button class="nav-item" data-view="gallery"><span>▤</span>Gallery</button>
-    </nav>
+<section class="view" id="poses">
+  <div class="page-heading"><div><p class="eyebrow">POSE LIBRARY</p><h2>Find your angle<span class="period">.</span></h2><p class="lead">A little direction can help a moment feel natural. Browse, save, and make each idea your own.</p></div><div class="heading-count"><b id="poseCount">12</b><span>POSE IDEAS</span></div></div>
+  <div class="toolbar"><label class="search-box"><span>⌕</span><input id="poseSearch" type="search" placeholder="Search pose ideas..." aria-label="Search pose ideas"></label><div class="filter-row" id="poseFilters"><button class="filter active" data-filter="All">All poses</button><button class="filter" data-filter="Standing">Standing</button><button class="filter" data-filter="Sitting">Sitting</button><button class="filter" data-filter="Candid">Candid</button><button class="filter" data-filter="Group">Group</button></div></div>
+  <div class="smart-panel"><div><p class="eyebrow">SMART POSE FINDER</p><h3>Not sure what to try?</h3><p>Choose your setting and mood. Lensa suggests a matching idea from the pose library.</p></div><div class="smart-controls"><label>SETTING<select id="poseSetting"><option value="any">Anywhere</option><option value="window">Near a window</option><option value="outdoor">Outdoors</option><option value="cafe">Cafe / table</option><option value="friends">With friends</option><option value="wall">Wall / architecture</option></select></label><label>MOOD<select id="poseMood"><option value="natural">Natural & relaxed</option><option value="playful">Playful & candid</option><option value="editorial">Editorial & composed</option><option value="soft">Soft & thoughtful</option></select></label><button class="button button-dark" id="recommendPose">Find my pose ↗</button></div><div class="recommend-result" id="recommendResult">Your suggestion will appear here.</div></div><div class="pose-grid" id="poseList"></div>
+  <div class="empty-state" id="poseEmpty" hidden><span>⌕</span><b>No matching poses</b><p>Try another keyword or category.</p></div>
+</section>
 
-    <section class="view active" id="home">
-      <div class="section-heading"><div><p class="eyebrow">START CREATING</p><h2>Your studio</h2></div><span class="muted">01 — 05</span></div>
-      <div class="feature-grid">
-        <button class="feature feature-dark" data-view="poses"><span class="feature-num">01 / POSE LIBRARY</span><span class="feature-title">Find your<br>next pose.</span><span class="feature-link">Explore poses ↗</span></button>
-        <button class="feature feature-light" data-view="camera"><span class="feature-num">02 / PHOTObooth</span><span class="feature-title">Make a<br>photo strip.</span><span class="feature-link">Start shooting ↗</span></button>
-        <button class="feature feature-sand" data-view="learn"><span class="feature-num">03 / CAMERA SCHOOL</span><span class="feature-title">Learn to<br>compose.</span><span class="feature-link">Learn the basics ↗</span></button>
-        <button class="feature feature-outline" data-view="gallery"><span class="feature-num">04 / YOUR WORK</span><span class="feature-title">Keep your<br>best frames.</span><span class="feature-link">Open gallery ↗</span></button>
-      </div>
-      <div class="quote"><span>“</span><p>Great photographs begin with noticing the little things.</p></div>
-    </section>
+<section class="view" id="camera">
+  <div class="page-heading"><div><p class="eyebrow">CAPTURE SPACE</p><h2>Your photobooth<span class="period">.</span></h2><p class="lead">Set your frame, find your light, and create a four-shot strip.</p></div><span class="status-pill"><i></i> PRIVATE CAMERA</span></div>
+  <div class="camera-layout">
+    <div class="camera-main">
+      <div class="viewfinder" id="viewfinder"><video id="video" autoplay playsinline muted></video><div class="camera-placeholder" id="cameraPlaceholder"><span class="viewfinder-icon">◎</span><b>Your viewfinder</b><small>Start your camera to see the preview.</small></div><div class="overlay-grid thirds" id="gridOverlay"><i></i><i></i></div><div class="vf-top"><span>LENSA / LIVE VIEW</span><span id="cameraStatus">CAMERA OFF</span></div><div class="vf-bottom"><span id="mirrorLabel">MIRROR ON</span><span>COMPOSE WITH INTENTION</span></div></div>
+      <div class="camera-actions"><button class="button button-dark" id="startCamera">Start camera</button><button class="button button-outline" id="flipCamera" disabled>↔ Switch camera</button><button class="button button-outline" id="mirrorBtn">Mirror: on</button></div>
+      <div class="smart-panel angle-panel"><div><p class="eyebrow">ANGLE ASSISTANT</p><h3>Change your point of view.</h3><p>Choose what you're photographing for a practical angle and framing suggestion.</p></div><div class="smart-controls"><label>SUBJECT<select id="angleSubject"><option value="portrait">Solo portrait</option><option value="full">Full-body photo</option><option value="group">Group photo</option><option value="object">Object / still life</option><option value="selfie">Selfie</option></select></label><label>SPACE<select id="angleSpace"><option value="small">Small / indoor</option><option value="open">Open / outdoors</option><option value="busy">Busy background</option></select></label><button class="button button-dark" id="getAngle">Suggest an angle ↗</button></div><div class="recommend-result" id="angleResult">Choose a subject to get started.</div></div><div class="camera-settings"><div class="setting-block"><label>COMPOSITION GRID</label><select id="gridSelect"><option value="thirds">Rule of thirds</option><option value="center">Center cross</option><option value="square">Square grid</option><option value="off">No grid</option></select></div><div class="setting-block"><label>COUNTDOWN</label><select id="timerSelect"><option value="0">Off</option><option value="3">3 seconds</option><option value="5">5 seconds</option><option value="10">10 seconds</option></select></div><div class="setting-block"><label>PHOTO STRIP</label><select id="stripStyle"><option value="classic">Classic ivory</option><option value="dark">Gallery black</option><option value="warm">Warm paper</option><option value="polaroid">Polaroid stack</option><option value="contact">Contact sheet</option></select></div><div class="setting-block"><label>FRAME BORDER</label><select id="borderStyle"><option value="none">Clean edge</option><option value="thin">Fine border</option><option value="wide">Wide border</option><option value="accent">Accent frame</option></select></div></div><div class="edit-panel"><div><p class="eyebrow">PHOTO FINISH</p><h3>Make small adjustments.</h3><p>Adjustments are applied when you save. Original session frames remain unchanged.</p></div><div class="edit-controls"><label>LOOK<select id="photoFilter"><option value="none">Original</option><option value="soft">Soft light</option><option value="mono">Monochrome</option><option value="warm">Warm glow</option><option value="vivid">Vivid</option><option value="fade">Matte fade</option></select></label><label>BRIGHTNESS<input id="editBrightness" type="range" min="70" max="140" value="100"></label><label>CONTRAST<input id="editContrast" type="range" min="70" max="140" value="100"></label><label>SATURATION<input id="editSaturation" type="range" min="0" max="160" value="100"></label><button class="text-button" id="resetEdits">Reset adjustments</button></div></div>
+    </div>
+    <aside class="booth-side"><div class="booth-head"><div><p class="eyebrow">YOUR SESSION</p><h3 id="shotCount">00 <small>/ 04</small></h3></div><span class="session-dot"></span></div><div class="progress-track"><span id="shotProgress"></span></div><p class="booth-instruction" id="boothInstruction">Your four frames will appear here. Take your time between shots.</p><button class="capture-button" id="captureBtn" disabled><span>◎</span> Capture frame <small>01—04</small></button><div class="thumb-grid" id="strip"><div class="thumb-empty">01</div><div class="thumb-empty">02</div><div class="thumb-empty">03</div><div class="thumb-empty">04</div></div><div class="booth-buttons"><button class="button button-outline" id="retakeBtn" disabled>Undo last</button><button class="button button-outline" id="resetStrip" disabled>Reset</button></div><button class="button button-dark save-strip" id="saveStrip" disabled>Save photo strip ↗</button><p class="privacy-note">Your camera is used only after you give permission. Photos are kept on this device unless you choose to save or share them.</p></aside>
+  </div>
+</section>
 
-    <section class="view" id="poses">
-      <div class="section-heading"><div><p class="eyebrow">POSE LIBRARY</p><h2>Find your angle.</h2></div></div>
-      <p class="intro">Choose a setting and try a simple direction. Make it your own rather than copying it exactly.</p>
-      <div class="chips" id="poseFilters">
-        <button class="chip selected" data-filter="All">All</button><button class="chip" data-filter="Standing">Standing</button><button class="chip" data-filter="Sitting">Sitting</button><button class="chip" data-filter="Candid">Candid</button><button class="chip" data-filter="Group">Group</button>
-      </div>
-      <div class="pose-list" id="poseList"></div>
-    </section>
+<section class="view" id="learn">
+  <div class="page-heading"><div><p class="eyebrow">CAMERA SCHOOL</p><h2>Learn the frame<span class="period">.</span></h2><p class="lead">Simple photography principles to help you make more intentional images.</p></div></div>
+  <div class="lesson-layout">
+    <article class="lesson-feature"><span class="lesson-tag">START HERE · 01</span><h3>Composition<br>is a choice.</h3><p>Before you press the shutter, look at the edges of your frame. Notice what belongs, what distracts, and where your eye goes first.</p><div class="lesson-visual"><div class="visual-grid"></div><span class="visual-subject"></span><small>SUBJECT PLACEMENT / 03 × 03</small></div></article>
+    <div class="lesson-list">
+      <article class="lesson-card"><span>02 / COMPOSITION</span><h3>Rule of thirds</h3><p>Divide your frame into nine sections. Placing a subject near a line or intersection can create a balanced, dynamic image.</p><div class="mini-third"><b></b></div></article>
+      <article class="lesson-card"><span>03 / DIRECTION</span><h3>Leading lines</h3><p>Paths, railings, architecture, and shadows can guide the viewer's eye toward your subject.</p><div class="mini-lines"><i></i><i></i><i></i></div></article>
+      <article class="lesson-card"><span>04 / LIGHT</span><h3>Find soft light</h3><p>Try open shade or light near a window. Observe how the direction and softness of light change the mood.</p><div class="mini-light"></div></article>
+      <article class="lesson-card"><span>05 / PERSPECTIVE</span><h3>Move your viewpoint</h3><p>Try eye-level, a slightly higher viewpoint, or a wider frame. Choose the angle that best tells your story.</p></article>
+      <article class="lesson-card"><span>06 / BACKGROUND</span><h3>Keep it intentional</h3><p>Check behind your subject. A simple background can help the main subject stand out.</p></article><article class="lesson-card"><span>07 / EXPOSURE</span><h3>Balance the brightness</h3><p>Exposure controls how bright or dark an image appears. Tap your subject to set focus and exposure on many phone cameras, then adjust gently if highlights or shadows lose detail.</p><div class="exposure-demo"><span>−</span><i></i><b>EV</b><i></i><span>+</span></div></article><article class="lesson-card"><span>08 / FOCUS</span><h3>Give the subject priority</h3><p>Tap the main subject to focus. Hold the phone steady and check that the important part of the scene is sharp.</p></article>
+    </div>
+  </div>
+</section>
 
-    <section class="view" id="camera">
-      <div class="section-heading"><div><p class="eyebrow">CAPTURE SPACE</p><h2>Photobooth</h2></div><span class="live-dot">CAMERA</span></div>
-      <p class="intro">Allow camera access, choose a guide, and capture a four-frame strip.</p>
-      <div class="camera-shell">
-        <video id="video" autoplay playsinline muted></video>
-        <canvas id="captureCanvas" hidden></canvas>
-        <div class="camera-placeholder" id="cameraPlaceholder"><span>◎</span><b>Your viewfinder</b><small>Start the camera to begin</small></div>
-        <div class="grid-overlay thirds" id="gridOverlay"><i></i><i></i></div>
-        <div class="camera-label">LENSA / LIVE VIEW</div>
-      </div>
-      <div class="camera-controls">
-        <button class="secondary" id="startCamera">Start camera</button>
-        <button class="secondary" id="flipGrid">Grid: on</button>
-        <button class="secondary" id="switchGrid">Grid: thirds</button>
-      </div>
-      <div class="booth-panel">
-        <div><p class="eyebrow">PHOTO STRIP</p><h3 id="shotCount">0 / 4 frames</h3></div>
-        <button class="primary" id="captureBtn" disabled>Capture frame</button>
-      </div>
-      <div class="strip" id="strip"><p class="muted">Your captured frames will appear here.</p></div>
-      <div class="camera-controls"><button class="secondary" id="resetStrip">Reset strip</button><button class="secondary" id="saveStrip" disabled>Save strip</button></div>
-      <p class="notice">Camera access requires HTTPS (or localhost) and your permission. Your captures stay in this browser unless you save or share them.</p>
-    </section>
+<section class="view" id="gallery">
+  <div class="page-heading"><div><p class="eyebrow">PERSONAL COLLECTION</p><h2>Moments, kept<span class="period">.</span></h2><p class="lead">Your saved photo strips, collected in one place on this device.</p></div><div class="heading-count"><b id="galleryCount">0</b><span>COLLECTIONS</span></div></div>
+  <div class="gallery-toolbar"><span id="galleryMessage">YOUR LENSA COLLECTION</span><button class="text-button" id="clearGallery">Clear gallery</button></div>
+  <div class="gallery-grid" id="galleryGrid"></div>
+  <div class="empty-gallery" id="galleryEmpty"><span>▤</span><h3>Your gallery is waiting.</h3><p>Create a photo strip in the photobooth and save it here.</p><button class="button button-dark" data-view="camera">Go to photobooth ↗</button></div>
+</section>
 
-    <section class="view" id="learn">
-      <div class="section-heading"><div><p class="eyebrow">CAMERA SCHOOL</p><h2>Learn the frame.</h2></div></div>
-      <p class="intro">A few fundamentals can make a photograph feel more intentional.</p>
-      <article class="lesson"><span class="lesson-no">LESSON 01</span><h3>Rule of thirds</h3><p>Imagine your frame divided into nine equal sections. Place a subject near a line or intersection to create balance and visual interest.</p><div class="diagram thirds-demo"><i></i><i></i><b></b></div></article>
-      <article class="lesson"><span class="lesson-no">LESSON 02</span><h3>Look for leading lines</h3><p>Paths, railings, walls, and shadows can guide the viewer's eye toward your subject.</p><div class="line-demo"><span></span><span></span><span></span></div></article>
-      <article class="lesson"><span class="lesson-no">LESSON 03</span><h3>Notice the light</h3><p>Try soft light near a window or in open shade. Check where the light falls and how it shapes the scene.</p><div class="light-demo"></div></article>
-      <article class="lesson"><span class="lesson-no">LESSON 04</span><h3>Change your perspective</h3><p>Take a moment to try eye-level, a slightly higher viewpoint, or a wider composition. Choose the angle that tells your story.</p></article>
-    </section>
-
-    <section class="view" id="gallery">
-      <div class="section-heading"><div><p class="eyebrow">PERSONAL COLLECTION</p><h2>Your gallery.</h2></div></div>
-      <p class="intro">Photo strips saved on this device appear here.</p>
-      <div class="gallery-grid" id="galleryGrid"><p class="muted">No saved strips yet. Visit the Photobooth to create one.</p></div>
-    </section>
-  </main>
-  <footer><span>LENSA STUDIO</span><span>MAKE EVERY FRAME COUNT.</span></footer>
-  <script src="app.js"></script>
-</body>
-</html>
+<section class="view" id="inspiration"><div class="page-heading"><div><p class="eyebrow">CREATIVE NOTEBOOK</p><h2>Inspiration board<span class="period">.</span></h2><p class="lead">Collect photo ideas, locations, moods, and little details you want to try.</p></div><div class="heading-count"><b id="ideaCount">0</b><span>SAVED IDEAS</span></div></div><div class="idea-composer"><div><p class="eyebrow">ADD TO YOUR BOARD</p><h3>Save an idea before it slips away.</h3><p>Write a concept, pose, location, color palette, or shot you want to recreate.</p></div><div class="idea-form"><input id="ideaTitle" maxlength="70" placeholder="Idea title (e.g. Golden-hour portraits)"><textarea id="ideaBody" maxlength="500" rows="3" placeholder="Describe the mood, setting, colors, or details..."></textarea><div class="idea-form-bottom"><label class="upload-label">＋ Add reference image <input type="file" id="ideaImage" accept="image/*"></label><button class="button button-dark" id="addIdea">Save idea ↗</button></div><small id="ideaImageName">Images are stored locally on this device.</small></div></div><div class="idea-board" id="ideaBoard"></div><div class="empty-gallery" id="ideasEmpty"><span>✧</span><h3>Your next idea starts here.</h3><p>Save a creative direction, reference image, or photo concept.</p></div></section><section class="view" id="settings">
+  <div class="page-heading"><div><p class="eyebrow">PREFERENCES</p><h2>Studio settings<span class="period">.</span></h2><p class="lead">A few details to make the studio feel right for you.</p></div></div>
+  <div class="settings-card"><div><b>Appearance</b><p>Choose a light or dark studio interface.</p></div><button class="button button-outline" id="settingsTheme">Toggle appearance</button></div>
+  <div class="settings-card"><div><b>Local photo storage</b><p>Your saved strips are stored in this browser on this device. Clearing app data may remove them.</p></div><span class="settings-state">ON DEVICE</span></div>
+  <div class="settings-card"><div><b>About Lensa Studio</b><p>A personal photography companion for posing, composition practice, and photobooth sessions.</p></div><span class="settings-state">V2.0</span></div>
+  <p class="settings-footnote">Camera access is requested only when you start the photobooth. The app does not upload your camera feed to a server.</p>
+</section>
+<footer class="footer"><span>© LENSA STUDIO</span><span>MAKE EVERY FRAME COUNT.</span></footer>
+</main>
+</div>
+<nav class="mobile-nav" aria-label="Mobile navigation"><button class="active" data-view="home"><span>⌂</span>Home</button><button data-view="poses"><span>✳</span>Poses</button><button data-view="camera"><span>◎</span>Camera</button><button data-view="learn"><span>▦</span>Learn</button><button data-view="gallery"><span>▤</span>Gallery</button><button data-view="inspiration"><span>✧</span>Ideas</button></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
