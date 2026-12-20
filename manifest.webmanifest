@@ -1,0 +1,14 @@
+{
+  "name": "Lensa Studio",
+  "short_name": "Lensa",
+  "description": "A thoughtful photography companion.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f1ec",
+  "theme_color": "#171816",
+  "orientation": "any",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

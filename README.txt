@@ -1,41 +1,27 @@
-LENSA STUDIO — PRO STARTER V2.0
+LENSA STUDIO — ONE-PASS UPDATE 3.1
 
-WHAT'S INCLUDED
-- Redesigned professional editorial interface; desktop sidebar and mobile bottom navigation
-- Responsive layout and light/dark appearance preference
-- Pose library with category filters, live search, and saved favorites
-- Photobooth camera preview with front/rear camera switching where supported
-- Mirror preview toggle, rule-of-thirds / center / square / no-grid options
-- 0 / 3 / 5 / 10 second countdown
-- Four-frame photo strip with three visual styles
-- Undo last frame, reset session, save/download strip
-- Local gallery with download and delete controls
-- Photography learning cards
-- Local browser storage for theme, favorites, and saved strips
+WHAT THIS UPDATE DOES
+• Keeps your existing Lensa Studio pages and features.
+• Adds Android/browser back-button navigation between app sections.
+• Releases the camera when leaving the photobooth or switching away from the app.
+• Adds live filter feedback to the four captured thumbnails; exported strips still use the app's existing photo-finish rendering.
+• Adds installable web-app metadata and a simple offline app shell for the pages/assets.
+• Adds small-screen layout and keyboard-focus refinements.
+• Updates the visible version label to 3.1.
 
-IMPORTANT LIMITATIONS
-- This is a web app project, not yet an Android APK.
-- Camera needs HTTPS (GitHub Pages works) or localhost and user permission.
-- Camera switching depends on the phone/browser and available cameras.
-- Gallery and favorites use browser localStorage. They remain on that device/browser and can be lost if app/browser data is cleared.
-- The Google Fonts import needs internet; system fallback fonts are provided.
-- Test camera permission, camera switching, back navigation, and storage in the final Android wrapper before considering the APK complete.
+IMPORTANT
+This is a one-pass patch package, not a replacement for your existing style.css or app.js. Keep those two files. The updated index.html expects them in the same GitHub repository root, and it loads enhancements.js after app.js.
 
-PUBLISH
-1. Extract this ZIP.
-2. Upload index.html, style.css, app.js to your GitHub repository root.
-3. In GitHub repository Settings > Pages, deploy from the main branch and root folder.
-4. Open the generated HTTPS URL on your Android phone.
-5. Test all features and allow camera permission when asked.
-6. After web testing, package the HTTPS app into an Android APK using a free Android wrapper/build route. Android camera permission and navigation must be tested in that wrapper.
+ONE-TIME UPDATE STEPS
+1. Open your GitHub repository: https://github.com/malexaaar-lab/Lensa-Studio
+2. Upload the five files from this package to the repository root: index.html, enhancements.js, manifest.webmanifest, sw.js, and icon.svg.
+3. Choose to replace the existing index.html when GitHub asks. Do NOT delete style.css or app.js.
+4. Commit the changes to the main branch.
+5. Wait for GitHub Pages to finish publishing, then open https://malexaaar-lab.github.io/Lensa-Studio/ and refresh once.
+6. If an older version remains visible, close the tab and reopen the site. The service worker updates its cache after deployment.
 
-
-VERSION 3.0 ADDITIONS
-- Smart Pose Finder: setting + mood based suggestions from the built-in pose library. This works offline with curated rules; it is not a cloud AI model and requires no paid API.
-- Angle Assistant: practical camera angle and framing tips for portraits, full-body photos, groups, objects, and selfies.
-- Additional photobooth templates: Polaroid-style and 2x2 contact sheet, plus classic, dark, and warm.
-- Border styles: clean, fine, wide, and accent.
-- Photo finish tools: original, soft, monochrome, warm, vivid, and matte looks; brightness, contrast, and saturation controls are applied to exported strips.
-- More learning cards: exposure and focus.
-- Inspiration board: save notes and optional compressed reference images locally, with delete controls.
-- Storage note: inspiration images and strips use browser localStorage. Large collections may fill device storage; reference images are resized/compressed.
+NOTES
+• This remains a web app/PWA, not an APK. A separate Android packaging step is still needed for an APK.
+• Camera access requires HTTPS and permission. GitHub Pages uses HTTPS.
+• The offline shell caches the app files, but camera permission and some browser features still require the browser/device.
+• Photos and saved items remain in local browser storage; clearing site/app data can remove them.
